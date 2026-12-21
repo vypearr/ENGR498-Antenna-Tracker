@@ -30,4 +30,4 @@ ISS position retrieval and serial command acknowledgments were demonstrated. ACK
 
 ## Project website
 
-The static project page is in docs/index.html. The demonstration video should be placed at docs/demo.mp4.
+[https://vypearr.github.io/ENGR498-Antenna-Tracker/](https://vypearr.github.io/ENGR498-Antenna-Tracker/)
